@@ -1,40 +1,101 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/pages/api-reference/create-next-app).
+# Flex Living Reviews Dashboard
 
-## Getting Started
+A comprehensive reviews management system for Flex Living properties with Hostaway API integration.
 
-First, run the development server:
+## 🔗 Live Demo
+**[View Live Dashboard]([https://your-app.vercel.app](https://deployment-60ustxaqy-khalid-mahrous-projects.vercel.app/))**
 
+## ✨ Features
+- Manager dashboard with advanced filtering
+- Review approval workflow
+- Property performance analytics
+- Public review display page
+- Hostaway API integration with mock data fallback
+
+## 🚀 Quick Start
+
+### Prerequisites
+- Node.js 20+
+- npm or yarn
+
+### Installation
 ```bash
+npm install
+cp .env.example .env.local
+# Edit .env.local with your Hostaway credentials
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+### Test API Endpoint
+Visit: http://localhost:3000/api/reviews/hostaway
 
-You can start editing the page by modifying `pages/index.js`. The page auto-updates as you edit the file.
+## 📊 Tech Stack
+- Next.js 14 (React 18)
+- Tailwind CSS
+- Axios
+- Hostaway API
 
-[API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) can be accessed on [http://localhost:3000/api/hello](http://localhost:3000/api/hello). This endpoint can be edited in `pages/api/hello.js`.
+## 📝 Documentation
+See `DOCUMENTATION.md` for detailed technical documentation including:
+- Architecture decisions
+- API behavior
+- Google Reviews research
+- Setup instructions
 
-The `pages/api` directory is mapped to `/api/*`. Files in this directory are treated as [API routes](https://nextjs.org/docs/pages/building-your-application/routing/api-routes) instead of React pages.
+## 🎯 Assessment Deliverables
+✅ Working API endpoint (`/api/reviews/hostaway`)  
+✅ Manager dashboard with filtering/sorting  
+✅ Review approval system  
+✅ Property analytics  
+✅ Public review display  
+✅ Comprehensive documentation  
 
-This project uses [`next/font`](https://nextjs.org/docs/pages/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🤖 AI Tools Used
+This project was developed with assistance from **Claude (Anthropic)** for:
+- Architecture planning
+- Code implementation
+- Documentation
+- Best practices guidance
 
-## Learn More
+## 📧 Contact
+[Khalid Mahrous]  
+[kmmbhassan@gmail.com]
 
-To learn more about Next.js, take a look at the following resources:
+---
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn-pages-router) - an interactive Next.js tutorial.
+**Built for Flex Living Developer Assessment**
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+---
 
-## Deploy on Vercel
+## **Step 4: Submission Package**
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+### **In the upload field, include:**
+1. **Link to GitHub repo**
+2. **Link to live Vercel deployment** ⭐ CRITICAL
+3. **Brief note:**
+```
+SUBMISSION NOTES:
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/pages/building-your-application/deploying) for more details.
+Live Demo: https://your-app.vercel.app
+GitHub Repo: https://github.com/yourusername/flex-living-reviews
+
+✅ All requirements completed:
+- Hostaway API integration with data normalization
+- Manager dashboard with filtering, sorting, and analytics
+- Review approval workflow
+- Public review display page
+- Google Reviews integration research
+- Complete documentation (DOCUMENTATION.md)
+
+🤖 AI Tool Used: Claude (Anthropic AI Assistant)
+- Used for architecture design, code implementation, and documentation
+- All code reviewed, tested, and understood before submission
+
+⚡ Key Features:
+- Mock data fallback for sandbox API limitations
+- Real-time filtering and statistics
+- Production-ready code structure
+- Comprehensive error handling
+
+Ready for review!
